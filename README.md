@@ -24,7 +24,7 @@ En nuestra empresa vamos a crear un “Escape Room” para adolescentes. En esta
 
 1. Clona el repositorio
 ```
-git clone  https://github.com/Igotz23/Proyecot-DAW-final
+git clone  https://github.com/Igotz23/Proyecto-DAW-final
 ```
 2. Levanta la aplicación
 ```
@@ -55,7 +55,7 @@ php artisan db:seed
 ### ⚙️ Clona el repositorio
 1. Biltegia Klonatu
 ```
-git clone https://github.com/Igotz23/Proyecot-DAW-final
+git clone https://github.com/Igotz23/Proyecto-DAW-final
 ```
 2. Levanta la aplicación  
 En el primer terminal
