@@ -1,0 +1,41 @@
+@extends('layouts.app')
+
+@section('title', "Editatu Erabiltzailea")
+    
+@section('content')
+<section>
+    <button></button>
+</section>
+<section class="bg-white rounded-xl p-4 w-1/2 md:w-1/3 self-center justify-self-center shadow-md ">
+    <form action="{{route('partidas.update',$partida)}}" method="POST" class="flex flex-col self-center">
+        @csrf
+        @method('PUT')
+
+        <label for="dificultad">Zailtasuna:</label>
+        <select id="dificultad" name="dificultad" class="border rounded-md p-2 mt-1 pr-2">
+                @if ($partida->dificultad === 'facil')
+                    <option value="facil" selected>Facil</option>
+                    <option value="medio">Medio</option>
+                    <option value="dificil">Dificil</option>
+                @elseif ($partida->dificultad === 'medio')
+                    <option value="facil">Facil</option>
+                    <option value="medio" selected>Medio</option>
+                    <option value="dificil">Dificil</option>
+                @elseif ($partida->dificultad === 'dificil')
+                    <option value="facil">Facil</option>
+                    <option value="medio">Medio</option>
+                    <option value="dificil" selected>Dificil</option>
+                @endif
+            </select><br>
+
+        <label for="tiempo">Denbora:</label>
+        <input type="text" id="tiempo" name="tiempo" value="{{$partida->tiempo}}" class="border rounded-md p-2 mt-1"><br>
+        <br>
+        <div class="flex justify-center">
+            <button type="submit" class="bg-fuchsia-800 hover:bg-fuchsia-700 w-fit px-4 rounded-full text-white py-2">
+                Gorde
+            </button>
+        </div>
+    </form>
+</section>
+@endsection
